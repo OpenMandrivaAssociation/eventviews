@@ -6,7 +6,7 @@
 %define devname %mklibname KPim6EventViews -d
 
 Name: eventviews
-Version:	26.08.3
+Version:	26.12.0
 %define is_beta %(if test `echo %{version} |cut -d. -f3` -ge 70; then echo -n 1; else echo -n 0; fi)
 %if %{is_beta}
 %define ftpdir unstable
@@ -36,7 +36,6 @@ BuildRequires: cmake(KF6Holidays)
 BuildRequires: cmake(KF6Contacts)
 BuildRequires: cmake(KF6Service)
 BuildRequires: cmake(KF6Completion)
-BuildRequires: cmake(KPim6CalendarUtils)
 BuildRequires: cmake(KPim6Akonadi)
 BuildRequires: cmake(KGantt6)
 BuildRequires: boost-devel
