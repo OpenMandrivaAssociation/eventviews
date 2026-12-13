@@ -37,6 +37,13 @@ BuildRequires: cmake(KF6Contacts)
 BuildRequires: cmake(KF6Service)
 BuildRequires: cmake(KF6Completion)
 BuildRequires: cmake(KPim6Akonadi)
+BuildRequires: cmake(KPim6AkonadiCalendar)
+BuildRequires: cmake(KF6I18n)
+BuildRequires: cmake(KF6Codecs)
+BuildRequires: cmake(KF6GuiAddons)
+BuildRequires: cmake(KF6IconThemes)
+BuildRequires: cmake(KF6ColorScheme)
+BuildRequires: cmake(KF6ItemModels)
 BuildRequires: cmake(KGantt6)
 BuildRequires: boost-devel
 BuildRequires: sasl-devel
